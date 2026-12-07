@@ -5,8 +5,8 @@ Personal website built with Astro, TailwindCSS, and TypeScript.
 ## 🚀 Development
 
 ```bash
-# Install dependencies
-npm install
+# Use Node.js 22.23.4 or later and install the locked dependencies
+npm ci
 
 # Start development server
 npm run dev
@@ -36,7 +36,7 @@ npm run preview
 
 ## 🎨 Tech Stack
 
-- **Framework**: [Astro](https://astro.build/) v5
+- **Framework**: [Astro](https://astro.build/) v7
 - **Styling**: [TailwindCSS](https://tailwindcss.com/) v4
 - **Language**: TypeScript
 - **Interactivity**: Solid.js

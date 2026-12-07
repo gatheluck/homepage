@@ -6,8 +6,6 @@ import { SITE_METADATA } from './src/consts.ts'
 import metaTags from 'astro-meta-tags'
 import tailwindcss from '@tailwindcss/vite'
 
-import robotsTxt from 'astro-robots-txt'
-
 // https://astro.build/config
 export default defineConfig({
   prefetch: true,
@@ -16,7 +14,7 @@ export default defineConfig({
   // default sharp service is needed to actually resize them. The previous
   // passthrough service shipped every original at full size. SVGs are passed
   // through either way.
-  integrations: [mdx(), sitemap(), solidJs(), metaTags(), robotsTxt()],
+  integrations: [mdx(), sitemap(), solidJs(), metaTags()],
   vite: {
     plugins: [tailwindcss()],
   },
